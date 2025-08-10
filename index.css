@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: antiquewhite;
+}
+h1{
+    margin-left: 32rem;
+    background-color: green;
+    margin-right: 39rem;
+    color: yellow;
+    border-radius: 2rem;
+    padding: 0.3rem;
+}
+.container{
+    border: 1px solid black;
+    width: 33rem;
+    height: 32rem;
+    margin-top: 5rem;
+    margin-left: 34rem;
+    border-radius: 2rem;
+    background-color: rgb(160, 154, 154);
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+input{
+  width: 20rem;
+  height: 2.5rem;
+  border-radius: 2rem;
+  font-size: 1.5rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   padding: 0.4rem;
+   text-align: center;
+   color: brown;
+}
+#btn{
+    font-size: 1.5rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: pointer;
+    margin-left: 0.2rem;
+    border-radius: 2rem;
+    padding: 0.2rem;
+    color: blue;
+    background-color: yellow;
+}
+#tlist{
+    margin-top: 1rem;
+    margin-left: 7rem;
+    font-size: 1.6rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#del{
+    font-size: 1.5rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 2rem;
+    padding: 0.2rem;
+    background-color: yellow;
+    color: red;
+    margin-left: 12rem;
+    margin-top: 0.3rem;
+    cursor: pointer;
+}
